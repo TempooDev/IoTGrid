@@ -1,0 +1,42 @@
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.0.0
+MinimumVisualStudioVersion = 17.8.0.0
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "IoTGrid.AppHost", "IoTGrid.AppHost\IoTGrid.AppHost.csproj", "{E97CA1B8-6A4B-49D9-9CAF-A7C6AAA84893}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "IoTGrid.ServiceDefaults", "IoTGrid.ServiceDefaults\IoTGrid.ServiceDefaults.csproj", "{A8AABE18-9EBA-4BB8-B8F1-97E322869616}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "IoTGrid.ApiService", "IoTGrid.ApiService\IoTGrid.ApiService.csproj", "{D08DC597-6D8A-41B0-87EF-9ECFF653182A}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "IoTGrid.Web", "IoTGrid.Web\IoTGrid.Web.csproj", "{AFDEB27A-83BB-4DA5-ADD4-6EAB4D714EDD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E97CA1B8-6A4B-49D9-9CAF-A7C6AAA84893}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E97CA1B8-6A4B-49D9-9CAF-A7C6AAA84893}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E97CA1B8-6A4B-49D9-9CAF-A7C6AAA84893}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E97CA1B8-6A4B-49D9-9CAF-A7C6AAA84893}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A8AABE18-9EBA-4BB8-B8F1-97E322869616}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A8AABE18-9EBA-4BB8-B8F1-97E322869616}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A8AABE18-9EBA-4BB8-B8F1-97E322869616}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A8AABE18-9EBA-4BB8-B8F1-97E322869616}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D08DC597-6D8A-41B0-87EF-9ECFF653182A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D08DC597-6D8A-41B0-87EF-9ECFF653182A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D08DC597-6D8A-41B0-87EF-9ECFF653182A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D08DC597-6D8A-41B0-87EF-9ECFF653182A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AFDEB27A-83BB-4DA5-ADD4-6EAB4D714EDD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AFDEB27A-83BB-4DA5-ADD4-6EAB4D714EDD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AFDEB27A-83BB-4DA5-ADD4-6EAB4D714EDD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AFDEB27A-83BB-4DA5-ADD4-6EAB4D714EDD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D5ED338E-D120-4010-BCF2-C01A2A44320E}
+	EndGlobalSection
+EndGlobal

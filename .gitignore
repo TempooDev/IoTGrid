@@ -1,0 +1,64 @@
+# ==========================================
+# .NET / C# (Aspire, Web, ApiService)
+# ==========================================
+*/bin/
+*/obj/
+*.suo
+*.user
+*.userosscache
+*.sln.doccache
+*.userprefs
+.vs/
+.vscode/
+.idea/
+appsettings.Development.json
+appsettings.Local.json
+
+# Aspire Specific
+.aspire/
+
+# ==========================================
+# Go (Ingestor)
+# ==========================================
+# Binarios compilados
+# ingestor-service/ingestor-go
+# ingestor-service/main
+# *.exe
+# *.exe~
+# *.dll
+# *.so
+# *.dylib
+
+# Vendor y dependencias (mejor que se descarguen con go mod download)
+# vendor/ 
+
+# ==========================================
+# Bun / Node.js / TypeScript (Public API)
+# ==========================================
+node_modules/
+bun.lockb
+dist/
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.turbo/
+
+# ==========================================
+# Docker & Infra (Postgres / Redis)
+# ==========================================
+.docker/
+# Ignorar carpetas de datos locales de Postgres si montas volúmenes
+postgres_data/
+redis_data/
+
+# ==========================================
+# Operating System
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
